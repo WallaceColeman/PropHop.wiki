@@ -1,4 +1,4 @@
-Home > Controls
+[Home](https://github.com/WallaceColeman/PropHop/wiki) > Controls
 
 # Movement
 w: move into scene
