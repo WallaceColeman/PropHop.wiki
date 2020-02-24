@@ -1,7 +1,10 @@
 Home > Controls
 
 # Movement
-### left:    a
-### right:   d
-### into:    w
-### outward: s
+w: move into scene
+
+a: move left
+
+s: move out of scene
+
+f: move right
