@@ -1,5 +1,5 @@
 # Welcome to the PropHop Wiki
-Controls
+[Controls](https://github.com/WallaceColeman/PropHop/wiki/Controls)
 
 Level Guide
 
