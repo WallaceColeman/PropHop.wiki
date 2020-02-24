@@ -3,4 +3,4 @@
 
 [Level Guide](https://github.com/WallaceColeman/PropHop/wiki/Level-Guide)
 
-Our Inspirations
+[Our Inspirations](https://github.com/WallaceColeman/PropHop/wiki/Our-Inspirations)
